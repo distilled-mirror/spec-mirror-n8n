@@ -10,7 +10,7 @@ info:
     name: Sustainable Use License
     url: https://github.com/n8n-io/n8n/blob/master/LICENSE.md
   version: 1.1.1
-  x-n8n-version: 3.7.4
+  x-n8n-version: 3.7.5
 externalDocs:
   description: n8n API documentation
   url: https://docs.n8n.io/api/
@@ -15977,6 +15977,9 @@ paths:
                             - type
                             - projectId
                             - projectName
+                        transferTo:
+                          type: string
+                          nullable: true
                         publishingError:
                           type: string
                         publishingErrorDetails:
@@ -16210,6 +16213,9 @@ paths:
                             - type
                             - projectId
                             - projectName
+                        transferTo:
+                          type: string
+                          nullable: true
                         publishingError:
                           type: string
                         publishingErrorDetails:
@@ -16390,6 +16396,9 @@ paths:
                             - type
                             - projectId
                             - projectName
+                        transferTo:
+                          type: string
+                          nullable: true
                         publishingError:
                           type: string
                         publishingErrorDetails:
@@ -16601,6 +16610,9 @@ paths:
                         - type
                         - projectId
                         - projectName
+                    transferTo:
+                      type: string
+                      nullable: true
                     publishingError:
                       type: string
                     publishingErrorDetails:
@@ -16774,6 +16786,9 @@ paths:
                         - type
                         - projectId
                         - projectName
+                    transferTo:
+                      type: string
+                      nullable: true
                     publishingError:
                       type: string
                     publishingErrorDetails:
